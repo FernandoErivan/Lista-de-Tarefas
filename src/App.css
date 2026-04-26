@@ -182,18 +182,12 @@
     border-right-color: var(--border);
   }
 }
-
-
-
-
-
 h1 {
   text-align: center;
   color: var(--text-h);
   margin-bottom: 20px;
 }
 
-/* Área do input + botão */
 input {
   padding: 10px 12px;
   border-radius: 6px;
@@ -211,7 +205,6 @@ input:focus {
   box-shadow: 0 0 0 2px var(--accent-bg);
 }
 
-/* Botão adicionar (global já existe, aqui refinamos para input) */
 .add-button {
   margin-left: 8px;
   padding: 10px 14px;
@@ -241,7 +234,6 @@ input:focus {
   outline-offset: 2px;
 }
 
-/* Lista de tarefas */
 ul {
   list-style: none;
   padding: 0;
@@ -251,7 +243,6 @@ ul {
   gap: 10px;
 }
 
-/* Cada tarefa */
 li {
   display: flex;
   justify-content: space-between;
@@ -263,13 +254,11 @@ li {
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
-/* Hover bonito nas tarefas */
 li:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
 
-/* Botão de remover (sobrescreve o verde padrão) */
 li button {
   background: transparent;
   border: 1px solid transparent;
@@ -284,7 +273,6 @@ li button:hover {
   transform: scale(1.1);
 }
 
-/* Layout do input + botão (caso queira melhorar organização) */
 .todo-input-area {
   display: flex;
   justify-content: center;
